@@ -1,0 +1,63 @@
+CORRECTNESS CHECK
+============================================================
+Original: [5, 2, 9, 1, 5, 6]
+Insertion Sort: [1, 2, 5, 5, 6, 9]
+Merge Sort: [1, 2, 5, 5, 6, 9]
+Quick Sort: [1, 2, 5, 5, 6, 9]
+
+SORTING PERFORMANCE ANALYZER
+============================================================
+
+DATA SIZE: 1000
+------------------------------------------------------------
+
+Input Type: Random
+Insertion Sort: 27.79 ms
+Merge Sort: 2.83 ms
+Quick Sort: 1.76 ms
+
+Input Type: Sorted
+Insertion Sort: 0.15 ms
+Merge Sort: 1.71 ms
+Quick Sort: 47.71 ms
+
+Input Type: Reverse
+Insertion Sort: 37.03 ms
+Merge Sort: 1.18 ms
+Quick Sort: 28.30 ms
+
+DATA SIZE: 5000
+------------------------------------------------------------
+
+Input Type: Random
+Insertion Sort: 552.30 ms
+Merge Sort: 10.84 ms
+Quick Sort: 6.29 ms
+
+Input Type: Sorted
+Insertion Sort: 0.67 ms
+Merge Sort: 7.28 ms
+Quick Sort: 1365.22 ms
+
+Input Type: Reverse
+Insertion Sort: 1180.13 ms
+Merge Sort: 12.36 ms
+Quick Sort: 851.03 ms
+
+DATA SIZE: 10000
+------------------------------------------------------------
+
+Input Type: Random
+Insertion Sort: 2453.76 ms
+Merge Sort: 20.82 ms
+Quick Sort: 12.96 ms
+
+Input Type: Sorted
+Insertion Sort: 1.01 ms
+Merge Sort: 24.46 ms
+Quick Sort: 4765.67 ms
+
+Input Type: Reverse
+Insertion Sort: 8346.61 ms
+Merge Sort: 47.22 ms
+Quick Sort: 7490.48 ms
